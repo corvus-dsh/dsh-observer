@@ -70,7 +70,7 @@ $ node scripts/bundle-purity-guard.mjs                      → exit 0，RESOURC
 「a RESOURCE condition, not a pass」）。
 
 CI 这一步因此写成与 graft-slice 相同的形状：**exit 2 ⇒ `::warning::` + 说明「本次没检查」+ exit 0；
-其它非 0 ⇒ 真失败**。本机（`D:\持久层能力架构\node_modules\typescript` 在上级目录）是真跑过的，
+其它非 0 ⇒ 真失败**。本机（`<workspace>\node_modules\typescript` 在上级目录）是真跑过的，
 基线 6 → 0 见 `docs/observer-baseline-report.md`。
 
 ---
